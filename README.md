@@ -121,4 +121,6 @@ In this sense, the film’s ultimate subject is not the decline of a social clas
 
 Keywords: The Magnificent Ambersons, Orson Welles, psychoanalysis, Oedipus complex, narcissism, melancholia, Lacan, Freud, object-relations, cinema and psychoanalysis, American cinema, Bumbalo Model, Theory of Adult Egocentric Language.
 
+NO EXTERNAL REFERENCES ARE INCLUDED. ALL THEORETICAL CONSTRUCTS, INTERPRETATIONS, AND PSYCHOANALYTIC FORMULATIONS PRESENTED HERE ARE ORIGINAL INTELLECTUAL CONTRIBUTIONS BY THE AUTHOR.
+
 © 2026 Dr. Vincenzo Bumbalo. All rights reserved. This work is fully protected by international copyright legislation. Any unauthorized use, reproduction, distribution, storage, or transmission is strictly forbidden and will be prosecuted under applicable law. No part of this material may be copied, archived, or disseminated without prior written authorization from the author.
